@@ -1,5 +1,7 @@
 # mcp-data-reconcile
 
+[![mcp-data-reconcile MCP server](https://glama.ai/mcp/servers/newken2010/mcp-data-reconcile/badges/score.svg)](https://glama.ai/mcp/servers/newken2010/mcp-data-reconcile)
+
 Local CSV/TSV/XLSX reconciliation as an MCP toolset. Two messy files in
 (bank export vs ledger, system A vs system B, order vs invoice) — a tied-out
 report out: matched / left-only / right-only / amount-mismatch buckets,
